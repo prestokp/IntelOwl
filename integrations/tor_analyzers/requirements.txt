@@ -1,2 +1,2 @@
 Flask-Shell2HTTP~=1.9.1
-gunicorn~=20.1.0
+gunicorn~=26.0.0
